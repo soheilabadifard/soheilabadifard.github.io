@@ -12,6 +12,10 @@ redirect_from:
   - /talks/2025-12-10-kcap-talk
 ---
 
+**Tracking Droplet-scale Coalescence During Condensation Frosting on a Laser-patterned Metallic Surface Using an AI Segmentation Model**<br>
+Poster · 42nd Annual Meeting of the American Society for Gravitational and Space Research (ASGSR 2026), Crystal City, VA, USA · December 2026<br>
+Graduate Student Poster Session.
+
 **GLIIDE: Global-Local Image Integration via Descriptive Extraction**<br>
 Talk · 13th Knowledge Capture Conference (K-CAP 2025), Dayton, OH, USA · December 2025<br>
 On [GLIIDE](/publications/#dalal2025gliide), a two-track generative framework for scene graph generation.
