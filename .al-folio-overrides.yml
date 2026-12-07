@@ -8,3 +8,10 @@ overrides:
     upstream_sha256: 2a37611539b5b3d59050cc20b8d008ca070e253d953724f6499a422e9b186f63
     local_sha256: 30c7f64f9ac4261e2abd35cc2212d6709442b1af16a9000533ce06b6c27115bf
     acknowledged_at: '2026-12-07'
+  _layouts/about.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/about.liquid
+    upstream_sha256: 2c28eb83b71fe65f252202c11f0b4a19a9b6f1faccdc870b4f91c4ea51d0c6f1
+    local_sha256: 304c56c359c2cf6c8328299dad63abd54954aa9f677df275367d79af5b448450
+    acknowledged_at: '2026-12-07'

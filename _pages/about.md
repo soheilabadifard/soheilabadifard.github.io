@@ -20,7 +20,7 @@ announcements:
   enabled: true # includes a list of news items
   scrollable: true # fixed-height box with a scroll bar (height set in _includes/news.liquid)
   limit: # blank = no count limit (they scroll)
-  since: 2025 # homepage shows news from this year on; older items are only on /news/
+  since: 2026 # homepage shows news from this year on; older items are only on /news/
 
 latest_posts:
   enabled: false
