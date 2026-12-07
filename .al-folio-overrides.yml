@@ -6,5 +6,5 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _includes/news.liquid
     upstream_sha256: 2a37611539b5b3d59050cc20b8d008ca070e253d953724f6499a422e9b186f63
-    local_sha256: 52d77469b393a82fa7b45c3d0ba9bd7b6ad40e50dba3322315f45a43d75a5fa0
+    local_sha256: 30c7f64f9ac4261e2abd35cc2212d6709442b1af16a9000533ce06b6c27115bf
     acknowledged_at: '2026-12-07'
