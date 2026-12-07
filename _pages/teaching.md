@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Teaching assistantships at Bilkent University, Department of Computer Engineering, Ankara, Turkey.
 nav: true
 nav_order: 3

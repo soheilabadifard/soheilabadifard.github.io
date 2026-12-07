@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Ph.D. student in Computer Science, <a href="https://www.k-state.edu/">Kansas State University</a>
 redirect_from:

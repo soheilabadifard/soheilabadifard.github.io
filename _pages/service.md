@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /service/
-title: service
+title: Service
 description: Organizing, reviewing, and student leadership.
 nav: true
 nav_order: 4
