@@ -31,6 +31,10 @@ nav_order: 4
 - European Semantic Web Conference (ESWC), 2026
 - International Conference on Biological and Biomedical Ontology (ICBO), 2025
 
+**Workshops**
+
+- Program Committee, [First Workshop on LLM-driven Knowledge Graph and Ontology Engineering (LLMS4KGOE)](https://koncordantlab.github.io/LLM4KGOE-ESWC/), ESWC 2026
+
 ## Student leadership
 
 - **President**, Computer Science Graduate Student Association (CS-GSA), Kansas State University, 2026–2027
