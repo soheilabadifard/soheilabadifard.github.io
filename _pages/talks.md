@@ -14,7 +14,7 @@ redirect_from:
 
 **Tracking Droplet-scale Coalescence During Condensation Frosting on a Laser-patterned Metallic Surface Using an AI Segmentation Model**<br>
 Poster · 42nd Annual Meeting of the American Society for Gravitational and Space Research (ASGSR 2026), Crystal City, VA, USA · December 2026<br>
-Graduate Student Poster Session.
+Graduate Student Poster Session (poster 69, Friday, December 4). The abstract is in the [online program](https://cf23.xcddev.com/asgsr/program/6pArilx/index.cfm).
 
 **GLIIDE: Global-Local Image Integration via Descriptive Extraction**<br>
 Talk · 13th Knowledge Capture Conference (K-CAP 2025), Dayton, OH, USA · December 2025<br>
